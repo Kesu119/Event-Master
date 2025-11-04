@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PortFolio Page</title>
+     
+    <!-- font awesome -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+     <link rel="stylesheet" href="./css/bootstrap.min.css">
+      <link rel="stylesheet" href="./css/style.css">
+      
+</head>
+<body>
+
+     <!-- navbar -->   
+      <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid position-relative">
+
+          <a class="navbar-brand" href="#">
+            <img src="./images/logo.png" alt="EventMaster logo" class="logo-img img-fluid">
+          </a>
+
+            <button class="navbar-toggler bg-white gap-2" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo01" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon"></span>
+            </button>
+
+          <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
+          <!-- Left Links -->
+          <ul class="navbar-nav  me-auto z-2">
+            <li class="nav-item">
+              <a class="nav-link" href="./index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./event.html">Events</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./service.html">Services</a>
+            </li>
+          </ul>
+
+          <!-- Right Links -->
+          <ul class="navbar-nav ms-auto z-2">
+            <li class="nav-item">
+              <a class="nav-link" href="./portfolio.html">Portfolio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./pricing.html">Pricing</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./blog.html">Blogs</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./contact.html">Contact</a>
+            </li>
+          </ul>
+
+          </div>
+
+        </div>
+      </nav>
+
+      <!--s1 hero section -->
+       <section class="section page-bg ">
+            <div class="container">
+                <div class="row pt-5">
+                        <h1 class="title fs-1 fw-semibold text-gradient">Our Event Storyboard</h1>
+                        <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+                    <ol class="breadcrumb">
+                      <li class="breadcrumb-item text-gradient"><a href="index.html">Home</a></li>
+                      <li class="breadcrumb-item active text-gradient" aria-current="Gallary">Portfolio</li>
+                    </ol>
+                  </nav>   
+                   </div>  
+                </div>
+        </section>
+
+        <!-- s2 gallary -->
+             <section class="section ">
+                <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-9 text-center">
+                        <h3 class="title fs-1 fw-semibold text-gradient">Every photo tells the story of a dream we brought to life</h3>
+                    </div>
+                </div>
+    
+    <!-- Filter Buttons -->
+     <div class="row justify-content-center ">
+     <div class="text-center mb-4">
+      <button class="mt-3 btn mx-1 filter-btn active" data-filter="all">All</button>
+      <button class="mt-3 btn mx-1 filter-btn" data-filter="wedding">Wedding</button>
+      <button class="mt-3 btn mx-1 filter-btn" data-filter="corporate">Corporate</button>
+      <button class="mt-3 btn mx-1 filter-btn" data-filter="birthday">Birthday</button>
+      <button class="mt-3 btn mx-1 filter-btn" data-filter="concert">Concert</button>
+      <button class="mt-3 btn mx-1 filter-btn" data-filter="engagement">Engagement</button>
+      <button class="mt-3 btn mx-1 filter-btn" data-filter="culture">Culture</button>
+      <button class="mt-3 btn mx-1 filter-btn" data-filter="reception">Reception</button>
+      <button class="mt-3 btn mx-1 filter-btn" data-filter="other">Other</button>
+           <!-- <button class="mt-3 btn mx-1 filter-btn" data-filter="other2">other2</button> -->
+    </div>
+    </div>
+
+    <!-- Gallery Grid -->
+    <div class="row g-4" id="eventGallery">
+      <!-- Wedding -->
+      <div class="col-12 col-md-4 event-item wedding">
+        <div class="gallery-box">
+          <img src="./images/gallary/img-21.jpg" alt="Wedding" class=" portfolio-img img-fluid" />
+          <div class="event-caption">Sydney - Elegance Wedding</div>
+        </div>
+      </div>
+      <!-- Corporate -->
+      <div class="col-12 col-md-4 event-item  corporate">
+        <div class="gallery-box">
+          <img src="./images/gallary/img-22.jpg" alt="Corporate" class=" portfolio-img img-fluid" />
+          <div class="event-caption">Melbourne - Business Summit </div>
+        </div>
+      </div>
+      <!-- Birthday -->
+      <div class="col-md-4 event-item birthday">
+        <div class="gallery-box">
+          <img src="./images/gallary/img-23.jpg" alt="Birthday" class=" portfolio-img img-fluid" />
+          <div class="event-caption">Gold Coast - Beachside Birthday Bash</div>
+        </div>
+      </div>
+      <!-- Concert -->
+      <div class="col-md-4 event-item concert">
+        <div class="gallery-box">
+          <img src="./images/gallary/img-24.jpg" alt="Concert" class=" portfolio-img img-fluid" />
+          <div class="event-caption">Brisbane - Riverstage Rock Night</div>
+        </div>
+      </div>
+      <!-- engagement -->
+       <div class="col-md-4 event-item engagement">
+        <div class="gallery-box">
+          <img src="./images/gallary/img-25.jpg" alt="engagement" class=" portfolio-img img-fluid"/>
+          <div class="event-caption">Canberra - Lakeside Love Fest</div>
+        </div>
+      </div>
+      <!-- Culture -->
+       <div class="col-md-4 event-item culture">
+        <div class="gallery-box">
+          <img src="./images/gallary/img-10.jpg" alt="culture" class=" portfolio-img img-fluid"/>
+          <div class="event-caption">Darwin - Top End Cultural Carnival</div>
+        </div>
+      </div>
+      <!-- Reception -->
+       <div class="col-md-4 event-item reception">
+        <div class="gallery-box">
+          <img src="./images/gallary/img-26.jpg" alt="reception" class=" portfolio-img img-fluid" />
+          <div class="event-caption">Sydney - Harbourview Reception Gala</div>
+        </div>
+      </div>
+      <!-- other -->
+       <div class="col-md-4 event-item other">
+        <div class="gallery-box">
+          <img src="./images/gallary/img-12.jpg" alt="other" class=" portfolio-img img-fluid"/>
+          <div class="event-caption">Darwin - Diwali Party</div>
+        </div>
+      </div>
+
+      <!-- 2nd photos -->
+
+      <!-- Wedding 2 -->
+      <div class="col-md-4 event-item wedding">
+        <div class="gallery-box">
+          <img src="./images/celebrate/img-1.jpg" alt="Wedding" class=" portfolio-img img-fluid"/>
+          <div class="event-caption">Melbourne - Garden Wedding </div>
+        </div>
+      </div>
+      <!-- Corporate 2 -->
+      <div class="col-md-4 event-item corporate">
+        <div class="gallery-box">
+          <img src="./images/gallary/img-27.jpg" alt="Corporate" class=" portfolio-img img-fluid"/>
+          <div class="event-caption">Perth - West Coast Leadership Forum</div>
+        </div>
+      </div>
+       <!-- Birthday2 -->
+      <div class="col-md-4 event-item birthday">
+        <div class="gallery-box">
+          <img src="./images/gallary/img-6.jpg" alt="Birthday" class=" portfolio-img img-fluid"/>
+          <div class="event-caption">Hobart - Tasmanian Twilight Party</div>
+        </div>
+      </div>
+      <!-- Concert2 -->
+      <div class="col-md-4 event-item concert">
+        <div class="gallery-box">
+          <img src="./images/gallary/img-28.jpg" alt="Concert" class=" portfolio-img img-fluid"/>
+          <div class="event-caption">Melbourne - Laneway Music Festival</div>
+        </div>
+      </div>
+      <!-- engagement2 -->
+       <div class="col-md-4 event-item engagement">
+        <div class="gallery-box">
+          <img src="./images/gallary/img-21.jpg" alt="engagement" class=" portfolio-img img-fluid"/>
+          <div class="event-caption">Adelaide - Garden Glow Celebration</div>
+        </div>
+      </div>
+      <!-- Culture2 -->
+       <div class="col-md-4 event-item culture">
+        <div class="gallery-box">
+          <img src="./images/event/img-8.jpg" alt="culture" class=" portfolio-img img-fluid"/>
+          <div class="event-caption">Brisbane - River City Cultural Fest</div>
+        </div>
+      </div>
+      <!-- Reception2 -->
+       <div class="col-md-4 event-item reception">
+        <div class="gallery-box">
+          <img src="./images/gallary/img-29.jpg" alt="reception" class=" portfolio-img img-fluid" />
+          <div class="event-caption">Hobart - Seaside Reception Soirée</div>
+        </div>
+      </div>
+      <!-- other2-->
+       <div class="col-md-4 event-item other">
+        <div class="gallery-box">
+          <img src="./images/gallary/img-5.jpg" alt="other" class=" portfolio-img img-fluid"/>
+          <div class="event-caption">Sydney - Private Party</div>
+        </div>
+      </div>
+      <!-- other2 -->
+       <div class="col-md-4 event-item other">
+        <div class="gallery-box">
+          <img src="./images/gallary/img-7.jpg" alt="other" class=" portfolio-img img-fluid"/>
+          <div class="event-caption">Hobart - Bride Party</div>
+        </div>
+      </div>
+
+      <!-- 3rd photos -->
+       <!-- Wedding 3 -->
+      <div class="col-md-4 event-item wedding">
+        <div class="gallery-box">
+          <img src="./images/gallary/img-19.jpg" alt="Wedding" class=" portfolio-img img-fluid"/>
+          <div class="event-caption">Adelaide - Indian Wedding </div>
+        </div>
+      </div>
+      <!-- Corporate 3 -->
+      <div class="col-md-4 event-item corporate">
+        <div class="gallery-box">
+          <img src="./images/event/img-5.jpg" alt="Corporate" class=" portfolio-img img-fluid"/>
+          <div class="event-caption">Canberra - Capital Innovation Conference</div>
+        </div>
+      </div>
+       <!-- Birthday3 -->
+      <div class="col-md-4 event-item birthday">
+        <div class="gallery-box">
+          <img src="./images/gallary/img-30.jpg" alt="Birthday" class=" portfolio-img img-fluid"/>
+          <div class="event-caption">Darwin - Top End Birthday Fiesta</div>
+        </div>
+      </div>
+      <!-- Concert3 -->
+      <div class="col-md-4 event-item concert">
+        <div class="gallery-box">
+          <img src="./images/gallary/img-31.jpg" alt="Concert" class=" portfolio-img img-fluid"/>
+          <div class="event-caption">Brisbane - Riverstage Rock Night</div>
+        </div>
+      </div>
+      <!-- engagement3 -->
+       <div class="col-md-4 event-item engagement">
+        <div class="gallery-box">
+          <img src="./images/gallary/img-1.jpg" alt="engagement" class=" portfolio-img img-fluid"/>
+          <div class="event-caption">Perth - Sunset Soirée Engagement</div>
+        </div>
+      </div>
+      <!-- Culture3 -->
+       <div class="col-md-4 event-item culture">
+        <div class="gallery-box">
+          <img src="./images/gallary/img-32.jpg" alt="culture" class=" portfolio-img img-fluid"/>
+          <div class="event-caption">Brisbane - Holi  Cultural Fest</div>
+        </div>
+      </div>
+      <!-- Reception3 -->
+       <div class="col-md-4 event-item reception">
+        <div class="gallery-box">
+          <img src="./images/gallary/img-17.jpg" alt="reception" class=" portfolio-img img-fluid"/>
+          <div class="event-caption">Adelaide - Botanic Garden Banquet</div>
+        </div>
+      </div>
+      <!-- other3-->
+       <div class="col-md-4 event-item other">
+        <div class="gallery-box">
+          <img src="./images/gallary/img-13.jpg" alt="other" class=" portfolio-img img-fluid"/>
+          <div class="event-caption">Brisbane - Baby Shower Event</div>
+        </div>
+      </div>
+      <!-- other3 -->
+       <div class="col-md-4 event-item other">
+        <div class="gallery-box">
+          <img src="./images/gallary/img-33.jpg" alt="other" class=" portfolio-img img-fluid"/>
+          <div class="event-caption">Sydney - Haldi Indian-Wedding </div>
+        </div>
+      </div>
+      <!-- other3 -->
+       <div class="col-md-4 event-item other">
+        <div class="gallery-box">
+          <img src="./images/gallary/img-18.jpg" alt="other" class=" portfolio-img img-fluid"/>
+          <div class="event-caption">Sydney - Family Event</div>
+        </div>
+      </div>
+
+      <!-- No Results Message -->
+      <div id="noResultsMessage" class="col-12 text-center" style="display: none;">
+        <div class="alert alert-warning" role="alert">
+          😕 No events found for this category.
+        </div>
+      </div>
+    </div>
+  </div>
+        </section>
+
+        <!-- s3 video picture -->
+         <section class="section bg-img">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-12 col-md-6 order-1 order-md-0 ">
+              <div class="position-relative z-1">
+              <h2 class="title fs-1 fw-semibold text-gradient"> Crafting Moments, Creating Magic!</h2>
+              <h5 class="fs-4 text-gradient">Start Your Celebration Now! </h5>
+              <p class="mt-3 ">Step into a world where every event becomes an unforgettable experience. From dazzling weddings to corporate galas, we design, curate, and elevate your special occasions with unmatched style and precision. Let your moments shine brighter with our innovative event management solutions-where dreams turn into celebrations.</p>
+              <a href="./contact.html"><button class="btn btn-lg btn-gradiant ">Let’s Get Started</button></a>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 order-1 order-md-0 ">
+              <div class="text-center justify-content-center position-relative z-1 mt-5 mt-md-0">
+                  <div class="play-btn-wrapper">
+                    <div class="pulse-ring"></div>
+                    <div class="pulse-ring"></div>
+                    <div class="pulse-ring"></div>
+                    <a href="https://www.youtube.com/" target="_blank">
+                      <i class="fa-solid fa-circle-play play-img"></i>
+                    </a>
+                  </div>
+                </div>
+
+            </div>
+
+          </div>
+        </div>
+     </section>
+
+      <!--s4 Build trusted -->
+    <section class="section " id="counter-section-portfolio">
+            <div class="container">
+        <div class="row justify-content-center">
+        <div class="col-12 col-md-9 text-center">
+            <h1 class="fs-1 fw-semibold text-gradient">Numbers that Build Trust</h1>
+      </div>
+    </div>
+
+    <div class="row justify-content-center mt-4">
+      <div class="col-12 col-md-4 text-center">
+        <h1 class="counter-number-portfolio" data-target="200" data-suffix="+">0</h1>
+        <h5 class="fw-semibold">Events Managed</h5>
+      </div>
+
+      <div class="col-12 col-md-4 text-center border-start border-end  mt-4 mt-md-0">
+        <h1 class="counter-number-portfolio" data-target="98" data-suffix="%">0</h1>
+        <h5 class="fw-semibold">Client Satisfaction</h5>
+      </div>
+
+      <div class="col-12 col-md-4 text-center  mt-4 mt-md-0">
+        <h1 class="counter-number-portfolio" data-target="50" data-suffix="+">0+</h1>
+        <h5 class="fw-semibold">Trusted Vendor Partners</h5>
+      </div>
+    </div>
+  </div>
+       </section>
+
+        <!--s5 upcomming evenets -->
+        <section class="section sec-bg-color">
+          <div class="container">
+            <div class="row justify-content-center">
+              <div class="col-9 text-center">
+                <h1 class="title fs-1 fw-semibold text-gradient">Our upcomming Events</h1>
+              </div>
+            </div>
+
+            <div class="row mt-3 justify-content-center">
+              <!-- event1 -->
+              <div class=" col-md-6 col-lg-4 mt-4">
+                <div class="card event-card h-100 overflow-hidden">
+                  <div class="position-relative">
+                    <img src="./images/pe-1.jpg" alt="img" class="img-fluid object-fit-cover card-img-top event-card-img">
+                    <div class="date-time-info position-absolute">
+                     <div class="date-time text-center">24<br>feb </div>
+                    </div>
+                    </div>
+                  <div class="card-body">
+                    <span class="text-muted"><i class="fa-solid fa-location-dot me-1"></i> Darling Harbour, Sydney</span>
+                     <h4 class="mt-2">Sydney Summer Beats</h4>
+                    <p class="text-muted"> Feel the rhythm with top Aussie artists and vibrant summer vibes!</p>
+                     <div class="footer">
+                         <a href="#">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                      </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- event2 -->
+              <div class="col-md-6 col-lg-4 mt-4">
+                <div class="card event-card h-100 overflow-hidden">
+                  <div class=" position-relative">
+                    <img src="./images/pe-2.jpg" alt="img" class="img-fluid object-fit-cover card-img-top event-card-img">
+                    <div class="date-time-info position-absolute">
+                     <div class="date-time text-center">27<br>Feb </div>
+                    </div>
+                    </div>
+                  <div class="card-body">
+                    <span class="text-muted"><i class="fa-solid fa-location-dot me-1"></i> Royal Botanic Gardens, Melbourne</span>
+                     <h4 class="mt-2">Golden Love Vibes</h4>
+                    <p class="text-muted">Celebrate lasting love at this dreamy anniversary bash filled with music and laughter.</p>
+                     <div class="footer">
+                         <a href="#">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                      </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- event3 -->
+              <div class="col-md-6 col-lg-4 mt-4">
+                <div class="card event-card h-100 overflow-hidden">
+                  <div class=" position-relative">
+                    <img src="./images/pe-3.jpg" alt="img" class="img-fluid object-fit-cover card-img-top event-card-img">
+                    <div class="date-time-info position-absolute">
+                     <div class="date-time text-center">8<br>May </div>
+                    </div>
+                    </div>
+                  <div class="card-body">
+                    <span class="text-muted"><i class="fa-solid fa-location-dot me-1"></i> Hyatt Regency, Sydney</span>
+                     <h4 class="mt-2">Reception Royale</h4>
+                    <p class="text-muted"> A classy reception evening with live music, gourmet food, and elegant decor.</p>
+                     <div class="footer">
+                         <a href="#">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                      </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- event4 -->
+              <div class="col-md-6 col-lg-4 mt-4">
+                <div class="card event-card h-100 overflow-hidden">
+                  <div class=" position-relative">
+                    <img src="./images/pe-4.jpg" alt="img" class="img-fluid object-fit-cover card-img-top event-card-img">
+                    <div class="date-time-info position-absolute">
+                     <div class="date-time text-center">11<br>May </div>
+                    </div>
+                    </div>
+                  <div class="card-body">
+                    <span class="text-muted"><i class="fa-solid fa-location-dot me-1"></i>Lake Burley Griffin, Canberra</span>
+                     <h4 class="mt-2">Rhythm & Cheers</h4>
+                    <p class="text-muted"> Lively DJ night to groove, sip, and celebrate with your weekend crew.</p>
+                     <div class="footer">
+                         <a href="#">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                      </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- event5 -->
+              <div class="col-md-6 col-lg-4 mt-4">
+                <div class="card event-card h-100 overflow-hidden">
+                  <div class=" position-relative">
+                    <img src="./images/pe-5.jpg" alt="img" class="img-fluid object-fit-cover card-img-top event-card-img">
+                    <div class="date-time-info position-absolute">
+                     <div class="date-time text-center">8<br>Jun </div>
+                    </div>
+                    </div>
+                  <div class="card-body">
+                    <span class="text-muted"><i class="fa-solid fa-location-dot me-1"></i> Kings Park, Perth</span>
+                     <h4 class="mt-2">Garden of Promises</h4>
+                    <p class="text-muted"> Tie the knot in a lush green paradise with floral elegance.</p>
+                     <div class="footer">
+                         <a href="#">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                      </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+        </section>
+
+       <!-- footer -->
+         <footer class="bg-dark text-white">
+        <div class="container pt-5">
+          <div class="row">
+            <div class="col-12 col-md-6 col-lg-3">
+               <img src="./images/logo.png" alt="logo" class="img-fluid">
+
+              <div class="info d-flex flex-column gap-2">
+                <div>
+                <i class="fa-solid fa-envelope"></i>
+                 event-master@gmail.com
+                </div>
+
+                <div>
+                <i class="fa-solid fa-phone"></i>
+                 +61 00000-11111
+                </div>
+
+              </div>
+
+              <div class="icon-div mt-3">
+                <h5>Follow Us :</h5>
+                <div class="d-flex gap-3">
+                  <div class=" icon-back d-flex justify-content-center align-items-center">
+                    <a href="https://www.instagram.com"><i class="fa-brands fa-instagram"></i></a>
+                     </div>
+
+                     <div class=" icon-back d-flex justify-content-center align-items-center">
+                    <a href="https://www.facebook.com"><i class="fa-brands fa-facebook-f"></i></a>
+                     </div>
+
+                     <div class=" icon-back d-flex justify-content-center align-items-center ">
+                      <a href="https://www.youtube.com"><i class="fa-brands fa-youtube"></i></a>
+                     </div>
+
+                      <div class=" icon-back d-flex justify-content-center align-items-center">
+                        <a href="https://in.pinterest.com"> <i class="fa-brands fa-pinterest-p"></i></a>
+                     </div>
+                </div>
+              </div>
+
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4 offset-lg-1 mt-4 mt-lg-0">
+              <div class="row">
+                <div class="col-6">
+
+                  <div class="link1">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                      <a href="./index.html"><li>Home</li></a>
+                      <a href="./portfolio.html"><li>portfolio</li></a>
+                      <a href="./about.html"><li>About us</li></a> 
+                      <a href="./service.html"><li>services</li></a>
+                    </ul>
+                  </div>
+
+                </div>
+
+                <div class="col-6">
+
+                  <div class="link2">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                      <a href="./contact.html"><li>Contact</li></a>
+                      <a href="./pricing.html"><li>Pricing</li></a>
+                      <a href="./blog.html"><li>Blogs</li></a> 
+                      <a href="./event.html"><li>Events</li></a>
+                    </ul>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-4 text-center ">
+              <div class="location map-responsive rounded-3 overflow-hidden">
+                <h5><i class="fa-solid fa-map-pin"></i> Location :</h5>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d25206.585897032473!2d144.9973399538833!3d-37.84102381456089!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad64270233922c7%3A0x5045675218cd9b0!2sToorak%20VIC%203142%2C%20Australia!5e0!3m2!1sen!2sin!4v1747977689379!5m2!1sen!2sin"  height="150"  referrerpolicy="no-referrer-when-downgrade"></iframe>
+              </div>
+            </div>
+          </div>
+
+          <!-- email section -->
+    <div class="row justify-content-center">
+    <div class="col-lg-8 col-md-10 col-sm-12 text-center">
+      <h6>Let’s make your event unforgettable—start by sharing your email.</h6>
+      <form class="mt-3">
+        <div class="row justify-content-center gx-2">
+          <div class="col-12 col-md-7 mb-2 mb-md-0">
+            <input 
+              type="email" class="form-control w-100 form-email" placeholder="Your email-id" 
+              required>
+          </div>
+          <div class="col-5 col-md-auto">
+            <button type="submit" class="btn w-100 form-btn btn-gradiant">
+              Submit
+            </button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+          <hr>
+          <div class="d-flex flex-wrap justify-content-between">
+            <p>All rights reserved &copy; 2025</p>
+            <div class="d-flex justify-content-center gap-3">
+              <p>Terms & conditions</p>
+              <p >Privacy Policy</p>
+            </div>
+          </div>
+
+
+        </div>
+       </footer>
+
+  
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/script.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+// buttons.scss
+
+.btn{
+    &.btn-gradiant{
+        background: $btn-gradient;
+        color:$white;
+        border:none;
+    }
+}
+

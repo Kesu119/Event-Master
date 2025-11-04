@@ -1,0 +1,516 @@
+//video css
+.video-container {
+  position: relative;
+  height: 100vh;
+
+  .content {
+    position: relative;
+    color: $white;
+    text-align: center;
+    top: 60%;
+    transform: translateY(-50%);
+    padding: 0 20px;
+  }
+}
+
+//section3
+.about-img-2 {
+  position: absolute;
+  background: url('../images/s3-img5.jpg');
+  background-position: center;
+  background-repeat: no-repeat;
+  object-fit: cover;
+  height: 400px;
+  width: 250px;
+  border-radius: 50% / 30%;
+  left: -30%;
+  bottom: -3%;
+
+  &::after {
+    content: '';
+    border: 1px solid $golden;
+    position: absolute;
+    top: -7%;
+    right: 1%;
+    left: -10%;
+    bottom: 3%;
+    border-radius: 50% / 30%;
+    width: 110%;
+    height: 108%;
+  }
+
+  &::before {
+    content: '';
+    border: 1px solid $golden;
+    position: absolute;
+    top: -2%;
+    right: 5%;
+    left: -3%;
+    bottom: 4%;
+    border-radius: 50% / 30%;
+    width: 108%;
+    height: 106%;
+  }
+
+  @media (max-width: 991.98px) {
+    display: none;
+  }
+}
+
+//section4
+.s4-img {
+  height: 350px;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+
+  .event-photo-img{
+    transition: transform 0.4s ease;
+  }
+
+  &:hover {
+   .event-photo-img{
+      transform: scale(1.1);
+    }
+  }
+
+  .caption {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    color: $white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: all 0.5s ease-in-out;
+    padding: 20px;
+    text-align: center;
+    transform: scale(1.9);
+  }
+
+  .corner-frame {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    z-index: 1;
+
+    .br,
+    .bl {
+      position: absolute;
+      width: 30px;
+      height: 30px;
+      border-color: $white;
+      border-style: solid;
+      transition: all 0.5s ease-in-out;
+    }
+
+
+    &::after,
+    &::before {
+      content: "";
+      position: absolute;
+      width: 30px;
+      height: 30px;
+      border-color: $white;
+      border-style: solid;
+      transition: all 0.5s ease-in-out;
+    }
+
+    &::before {
+      top: 70px;
+      left: 50px;
+      border-width: 2px 0 0 2px;
+      border-top-left-radius: 12px;
+    }
+
+    &::after {
+      top: 70px;
+      right: 50px;
+      border-width: 2px 2px 0 0;
+      border-top-right-radius: 12px;
+    }
+
+    .br {
+      bottom: 90px;
+      right: 50px;
+      border-width: 0 2px 2px 0;
+      border-bottom-right-radius: 12px;
+    }
+
+    .bl {
+      bottom: 90px;
+      left: 50px;
+      border-width: 0 0 2px 2px;
+      border-bottom-left-radius: 12px;
+    }
+  }
+
+  &:hover {
+    .caption {
+      top: 0;
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  &:hover {
+    .corner-frame {
+      opacity: 1;
+    }
+  }
+
+  &:hover {
+    .corner-frame {
+      &::before {
+        top: 10px;
+        left: 10px;
+      }
+
+      &::after {
+        top: 10px;
+        right: 10px;
+      }
+
+      .br {
+        bottom: 10px;
+        right: 10px;
+      }
+
+      .bl {
+        bottom: 10px;
+        left: 10px;
+      }
+    }
+  }
+}
+
+//section-5
+.bg-img {
+  background: url('../../images/img6.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: $white;
+  position: relative;
+  background-attachment: fixed;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba($gray-900, 0.7);
+  }
+}
+
+.play-img {
+  font-size: 64px;
+  color: $white;
+  z-index: 1;
+  position: relative;
+}
+
+.play-btn-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.pulse-ring {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100px;
+  height: 100px;
+  border: 2px solid darken($gray-100, 20%);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  animation: pulse 2s infinite;
+  z-index: 0;
+
+  &:nth-child(1) {
+    animation-delay: 0s;
+  }
+
+  &:nth-child(2) {
+    animation-delay: 0.5s;
+  }
+
+  &:nth-child(3) {
+    animation-delay: 1s;
+  }
+
+  @keyframes pulse {
+    0% {
+      transform: translate(-50%, -50%) scale(0.8);
+      opacity: 1;
+    }
+
+    100% {
+      transform: translate(-50%, -50%) scale(2);
+      opacity: 0;
+    }
+  }
+}
+
+
+//PAGE 2 ABOUT PAGE SCSS
+
+//section mission
+.mission-img-left {
+  &.me-n5 {
+    margin-right: -48px;
+  }
+
+  .mison-1 {
+    border: 5px solid lighten($golden,20%);
+  }
+}
+
+.mison-2 {
+  border: 5px solid lighten($golden,20%);
+}
+
+//section vision  
+
+.img-box-1 {
+  width: 60%;
+
+  .vison1 {
+    border-top-right-radius: 90px;
+    border-bottom-left-radius: 90px;
+    border: 5px solid lighten($indigo, 60%);
+  }
+
+  .flower1 {
+    width: 60%;
+    top: 75%;
+    left: 25%
+  }
+}
+
+.img-box-2 {
+  position: relative;
+  transform: translateY(-100px);
+
+  .vison2 {
+    width: 60%;
+    border-top-left-radius: 90px;
+    border-bottom-right-radius: 90px;
+    margin-left: 40%;
+    border: 5px solid lighten($pink, 40%);
+    display: block;
+  }
+
+  .flower2 {
+    width: 30%;
+    top: -100px;
+    left: 50%;
+  }
+}
+
+//team img section
+.team-mem {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+  border-radius: 10px;
+
+  .team-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-bottom-left-radius: 90px;
+    border-top-right-radius: 90px;
+  }
+
+  .caption-box {
+    position: absolute;
+    bottom: 2%;
+    right: -100%;
+    padding: 24px 32px;
+    width: 100%;
+    box-sizing: border-box;
+    transition: all 0.5s ease-in-out;
+    transform: translateX(100%);
+    border-bottom-left-radius: 90px;
+    border-top-left-radius: 10px;
+  }
+
+  .icons {
+    padding: 4px 10px;
+    margin-top: -20px;
+    margin-right: 24px;
+  }
+
+  &:hover {
+    .caption-box {
+      transform: translateX(0);
+      right: 0;
+      left: 10px;
+    }
+  }
+}
+
+
+//EVENT PAGE SCSS
+
+.event-photo {
+  height: 350px;
+  width: 100%;
+}
+
+
+// //PORTFOLIO PAGE SCSS
+
+//  Gallery Box
+.gallery-box {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+
+  .portfolio-img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+  }
+
+  .event-caption {
+    position: absolute;
+    bottom: 0;
+    background: $gray-900;
+    width: 100%;
+    color: $white;
+    text-align: center;
+    padding: 8px 0;
+    font-size: 1rem;
+    border-radius: 0 0 12px 12px;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+  }
+
+  &:hover {
+    .portfolio-img {
+      transform: scale(1.05);
+    }
+
+    .event-caption {
+      opacity: 1;
+    }
+  }
+}
+
+.event-item {
+  display: none;
+
+  &.show {
+    display: block;
+    animation: fadeIn 0.5s ease-in-out;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.filter-btn {
+  background-color: lighten($gray-400, 10%);
+  color: darken($gray-500, 20%);
+  border-color: $gray-300;
+
+  &:hover {
+    background-color: $purple;
+    color: $white !important;
+    background-image: none;
+  }
+
+  &.active,
+  &:focus,
+  &:focus-visible {
+    background: $bg-gradient;
+    color: $white !important;
+  }
+}
+
+//BLOG PAGE SCSS
+
+.event-detail {
+  .blog-wedding-pic1,.blog-wedding-pic2 {
+    height: 400px;
+    width: 100%;
+    object-fit: cover;
+  }
+
+  .upper {
+    background-color: $pink;
+    color: $white;
+  }
+
+  .quote-box {
+    border-radius: 10px;
+    padding: 1.5rem 2rem;
+    position: relative;
+    font-style: italic;
+    font-size: 1rem;
+    color: darken($gray-500, 50%);
+    box-shadow: 3px 3px 3px 3px $gray-500 ;
+
+    &::after {
+      content: "”";
+      font-size: 7rem;
+      color: rgba($black, 0.05);
+      position: absolute;
+      bottom: 10px;
+      right: 20px;
+      line-height: 1;
+      font-weight: bold;
+      font-family: 'FontAwesome';
+    }
+  }
+
+  .blog-icon-back {
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+
+    &:hover {
+      transition: all 0.5s ease-in;
+      transform: translateY(-10px);
+    }
+  }
+}
+
+.side-info-div {
+  position: sticky;
+  top: 85px;
+}
+
+//CONTACT US PAGE SCSS
+.info-div-icon {
+  height: 40px;
+  width: 40px;
+  font-size: 20px;
+  border-radius: 50%;
+}

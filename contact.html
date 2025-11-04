@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us Page</title>
+
+    <!-- font awesome -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+     <link rel="stylesheet" href="./css/bootstrap.min.css">
+      <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <!-- navbar -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid position-relative">
+
+          <a class="navbar-brand" href="#">
+            <img src="./images/logo.png" alt="EventMaster logo" class="logo-img  img-fluid">
+          </a>
+
+            <button class="navbar-toggler bg-white gap-2" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo01" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon"></span>
+            </button>
+
+          <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
+          <!-- Left Links -->
+          <ul class="navbar-nav  me-auto z-2">
+            <li class="nav-item">
+              <a class="nav-link" href="./index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./event.html">Events</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./service.html">Services</a>
+            </li>
+          </ul>
+
+          <!-- Right Links -->
+          <ul class="navbar-nav ms-auto z-2">
+            <li class="nav-item">
+              <a class="nav-link" href="./portfolio.html">Portfolio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./pricing.html">Pricing</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./blog.html">Blogs</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./contact.html">Contact</a>
+            </li>
+          </ul>
+
+          </div>
+
+        </div>
+      </nav>
+
+    <!-- s1 hero section -->
+     <section class="section page-bg">
+      <div class="container">
+        <div class="row pt-5">
+            <h1 class="fw-semibold fs-1 title text-gradient">Get touch with us</h1>     
+            <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+                    <ol class="breadcrumb">
+                      <li class="breadcrumb-item text-gradient"><a href="index.html">Home</a></li>
+                      <li class="breadcrumb-item active text-gradient" aria-current="contact">Contact US</li>
+                    </ol>
+                  </nav>       
+        </div>
+      </div>
+     </section>
+
+     <!-- s2 company-info -->
+      <section class="section sec-bg-color">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-4 text-center">
+              <div class="p-3 h-100 card feature-card rounded-4">
+                <div class="info-div-icon d-flex align-items-center justify-content-center mx-auto mb-2 bg-gradient-color">
+                  <i class="fa-solid fa-envelope "></i>
+                </div>
+                <h4>Email Us</h4>
+                event-master@gmail.com
+              </div>
+            </div>
+
+            <div class="col-lg-4 text-center mt-4 mt-lg-0">
+              <div class=" p-3 h-100 card feature-card rounded-4">
+                <div class="info-div-icon d-flex align-items-center justify-content-center mx-auto mb-2 bg-gradient-color">
+                  <i class="fa-solid fa-phone"></i>
+                </div>
+                <h4>Phone No.</h4>
+                +61 00000-11111
+              </div>
+            </div>
+            
+            <div class="col-lg-4 text-center mt-4 mt-lg-0">
+              <div class="p-3 h-100 card feature-card rounded-4">
+                <div class="info-div-icon d-flex align-items-center justify-content-center mx-auto mb-2 bg-gradient-color">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <h4>Location</h4>
+                Hawksburn VIC, Australia
+              </div>
+            </div>
+          </div>
+
+          <div class="row mt-4">
+             <!-- contact-form -->
+            <div class="col-lg-7">
+              <form class="pt-5 ">
+                <div class="row">
+                <div class="col-12">
+                <select class="form-select form-control" id="event" name="event" required>
+                  <option selected>select Event</option>
+                   <option value="1">Wedding</option>
+                   <option value="2">Birthday party</option>
+                   <option value="3">Corporate party</option>
+                   <option value="4">Culture Events</option>
+                   <option value="5">Private Party</option>
+                   <option value="6">Dj/Concert Party</option>
+                   <option value="7">Other</option>
+                </select>
+                </div>
+                
+                  <div class="col-6 mt-3">
+                  <input type="text" placeholder="First Name" class="form-control" id="f-name" name="f-name" required>
+                  </div>
+                  <div class="col-6 mt-3">
+                  <input type="text" placeholder="Last Name" class="form-control" id="l-name" name="l-name" required>
+                  </div>
+                
+                  <div class="col-6 mt-3">
+                  <input type="text" placeholder="Your Mobile no." class="form-control" id="mobile" name="mobile" required>
+                  </div>
+                  <div class="col-6 mt-3">
+                  <input type="email" placeholder="Your email" class="form-control" id="your-email" name="your-email" required>
+                  </div>
+              
+                  <div class="col-12 mt-3">
+                  <textarea class="form-control" placeholder="Message..." rows="4" id="message" name="message"></textarea>
+                  </div>
+                   </div>
+                   <button class="btn btn-lg btn-gradiant mt-3" type="submit">Submit</button>
+                   
+                </form>
+                
+            </div>
+             <!-- map -->
+              <div class="col-lg-5 mt-5 mt-lg-0">
+              <div class="location map-responsive rounded-3 overflow-hidden">
+                <h5><i class="fa-solid fa-map-pin"></i> Location :</h5>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d25206.585897032473!2d144.9973399538833!3d-37.84102381456089!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad64270233922c7%3A0x5045675218cd9b0!2sToorak%20VIC%203142%2C%20Australia!5e0!3m2!1sen!2sin!4v1747977689379!5m2!1sen!2sin"  height="350" referrerpolicy="no-referrer-when-downgrade" class="w-100"></iframe>
+              </div>
+           
+            </div>
+          </div>
+
+          <div class="row mt-5">
+            <div class="icon-div text-center">
+                <h5>Follow Us :</h5>
+                <div class="d-flex gap-3 justify-content-center">
+                  <div class=" icon-back d-flex justify-content-center align-items-center primary-sec-bg-color">
+                    <a href="https://www.instagram.com"><i class="fa-brands fa-instagram"></i></a>
+                     </div>
+
+                     <div class=" icon-back d-flex justify-content-center align-items-center primary-sec-bg-color ">
+                    <a href="https://www.facebook.com"><i class="fa-brands fa-facebook-f"></i></a>
+                     </div>
+
+                     <div class=" icon-back d-flex justify-content-center align-items-center primary-sec-bg-color">
+                      <a href="https://www.youtube.com"><i class="fa-brands fa-youtube"></i></a>
+                     </div>
+
+                      <div class=" icon-back d-flex justify-content-center align-items-center primary-sec-bg-color">
+                        <a href="https://in.pinterest.com"> <i class="fa-brands fa-pinterest-p"></i></a>
+                     </div>
+                </div>
+              </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- footer -->
+        <footer class="bg-dark text-white">
+        <div class="container pt-5">
+          <div class="row">
+            <div class="col-12 col-md-6 col-lg-3">
+               <img src="./images/logo.png" alt="logo" class="img-fluid">
+
+              <div class="info d-flex flex-column gap-2">
+                <div>
+                <i class="fa-solid fa-envelope"></i>
+                 event-master@gmail.com
+                </div>
+
+                <div>
+                <i class="fa-solid fa-phone"></i>
+                 +61 00000-11111
+                </div>
+
+              </div>
+
+              <div class="icon-div mt-3">
+                <h5>Follow Us :</h5>
+                <div class="d-flex gap-3">
+                  <div class=" icon-back d-flex justify-content-center align-items-center">
+                    <a href="https://www.instagram.com"><i class="fa-brands fa-instagram"></i></a>
+                     </div>
+
+                     <div class=" icon-back d-flex justify-content-center align-items-center">
+                    <a href="https://www.facebook.com"><i class="fa-brands fa-facebook-f"></i></a>
+                     </div>
+
+                     <div class=" icon-back d-flex justify-content-center align-items-center ">
+                      <a href="https://www.youtube.com"><i class="fa-brands fa-youtube"></i></a>
+                     </div>
+
+                      <div class=" icon-back d-flex justify-content-center align-items-center">
+                        <a href="https://in.pinterest.com"> <i class="fa-brands fa-pinterest-p"></i></a>
+                     </div>
+                </div>
+              </div>
+
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4 offset-lg-1 mt-4 mt-lg-0">
+              <div class="row">
+                <div class="col-6">
+
+                  <div class="link1">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                      <a href="./index.html"><li>Home</li></a>
+                      <a href="./portfolio.html"><li>portfolio</li></a>
+                      <a href="./about.html"><li>About us</li></a> 
+                      <a href="./service.html"><li>services</li></a>
+                    </ul>
+                  </div>
+
+                </div>
+
+                <div class="col-6">
+
+                  <div class="link2">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                      <a href="./contact.html"><li>Contact</li></a>
+                      <a href="./pricing.html"><li>Pricing</li></a>
+                      <a href="./blog.html"><li>Blogs</li></a> 
+                      <a href="./event.html"><li>Events</li></a>
+                    </ul>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-4 text-center ">
+              <div class="location map-responsive rounded-3 overflow-hidden">
+                <h5><i class="fa-solid fa-map-pin"></i> Location :</h5>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d25206.585897032473!2d144.9973399538833!3d-37.84102381456089!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad64270233922c7%3A0x5045675218cd9b0!2sToorak%20VIC%203142%2C%20Australia!5e0!3m2!1sen!2sin!4v1747977689379!5m2!1sen!2sin"  height="150"  referrerpolicy="no-referrer-when-downgrade"></iframe>
+              </div>
+            </div>
+          </div>
+
+          <!-- email section -->
+    <div class="row justify-content-center">
+    <div class="col-lg-8 col-md-10 col-sm-12 text-center">
+      <h6>Let’s make your event unforgettable—start by sharing your email.</h6>
+      <form class="mt-3">
+        <div class="row justify-content-center gx-2">
+          <div class="col-12 col-md-7 mb-2 mb-md-0">
+            <input 
+              type="email" class="form-control w-100 form-email" placeholder="Your email-id" 
+              required>
+          </div>
+          <div class="col-5 col-md-auto">
+            <button type="submit" class="btn w-100 form-btn btn-gradiant">
+              Submit
+            </button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+          <hr>
+          <div class="d-flex flex-wrap justify-content-between">
+            <p>All rights reserved &copy; 2025</p>
+            <div class="d-flex justify-content-center gap-3">
+              <p>Terms & conditions</p>
+              <p >Privacy Policy</p>
+            </div>
+          </div>
+
+
+        </div>
+       </footer>
+
+    
+       <script src="./js/bootstrap.bundle.min.js"></script>
+   
+    <script src="./js/script.js"></script>
+</body>
+</html>

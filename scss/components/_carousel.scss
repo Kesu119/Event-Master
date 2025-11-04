@@ -1,0 +1,14 @@
+//carousel scss
+
+// SERVICE PAGE SCSS
+
+.carousel-item {
+  .carousel-img{
+    height: 350px;
+    width: 100%;
+    transition: transform 0.5s ease;
+    &:hover {
+      transform: scale(1.05);
+    }
+  }
+}

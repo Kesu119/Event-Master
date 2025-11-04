@@ -1,0 +1,33 @@
+//_navbar.scss
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: rgba($gray-900, 0.8);
+
+  .navbar-brand {
+    font-family: $font-family-code;
+    font-weight: $font-weight-bold;
+    right: 0;
+    left: 0;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+
+    .logo-img {
+      height: 80px;
+    }
+
+    @media (max-width:991.98px) {
+      position: relative;
+      display: block;
+    }
+  }
+
+  .nav-link {
+    color: $white !important;
+  }
+}

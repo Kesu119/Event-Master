@@ -1,0 +1,1029 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Management</title>
+    
+    <!-- font awesome -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <!-- remix Icon -->
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" integrity="sha512-XcIsjKMcuVe0Ucj/xgIXQnytNwBttJbNjltBV18IOnru2lDPe9KRRyvCXw6Y5H415vbBLRm8+q6fmLUU7DfO6Q==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+       <!-- swiper -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+      <!-- icon8 -->
+       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/i8-icon@0.9.4/i8-icon.min.css">
+
+     <link rel="stylesheet" href="./css/bootstrap.min.css">
+      <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <!-- navbar -->
+      <nav class="navbar navbar-expand-lg ">
+        <div class="container-fluid position-relative">
+
+          <a class="navbar-brand" href="#">
+            <img src="./images/logo.png" alt="EventMaster logo" class="logo-img img-fluid">
+          </a>
+
+            <button class="navbar-toggler bg-white gap-2" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo01" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon"></span>
+            </button>
+
+          <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
+          <!-- Left Links -->
+          <ul class="navbar-nav  me-auto z-2">
+            <li class="nav-item">
+              <a class="nav-link" href="./index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./event.html">Events</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./service.html">Services</a>
+            </li>
+          </ul>
+
+          <!-- Right Links -->
+          <ul class="navbar-nav ms-auto z-2">
+            <li class="nav-item">
+              <a class="nav-link" href="./portfolio.html">Portfolio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./pricing.html">Pricing</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./blog.html">Blogs</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./contact.html">Contact</a>
+            </li>
+          </ul>
+
+          </div>
+
+        </div>
+      </nav>
+ <!-- navbar end -->
+
+ <!-- s1 hero section -->
+<section class="hero-section position-relative overflow-hidden ">
+      <div class="video-container overflow-hidden">
+    <video autoplay muted loop playsinline class="w-100 h-100 position-absolute top-0 start-0 object-fit-cover">
+      <source src="./images/hero section video.mp4" type="video/mp4" class="img-fluid object-fit-cover">
+    </video>
+    <div class="overlay position-absolute top-0 start-0 w-100 h-100 z-0 overflow-hidden"></div>
+    <div class="content z-1">
+      <h5 class="text-center fs-4">Your Drem Event Planner</h5>
+      <h1 class="title text-center fs-1 fw-normal">Feel the Dream</h1>
+      <h5 class="text-center fs-4">Crafting unforgettable events</h5>
+      <a href="./contact.html" class="btn btn-lg btn-gradiant">Get Started</a>
+    </div>
+  </div>
+</section>
+
+  <!-- s2 events image-->
+   <section class="section sec-bg-color">
+    <div class="container">
+       <div class="row justify-content-center">
+        <div class="col-sm-10 col-md-8 text-center">
+          <h1 class="title fs-1 fw-semibold text-gradient">Celebrate the Extraordinary</h1>
+          <h4 class="fs-4 text-gradient">Turning Ideas into Unforgettable Experiences.</h4>
+        </div>
+      </div>
+
+       <div class="row mt-3">
+        <div class="col-12 col-lg-4">
+          <div class="s2-img order-1 order-lg-0 rounded-4 position-relative overflow-hidden">
+          <img src="./images/celebrate/img-1.jpg" class="img-fluid h-100 w-100 object-fit-cover" alt="img1">
+          <div class=" overlay  position-absolute h-100 w-100 d-flex flex-column justify-content-center align-items-center overflow-hidden ">
+          <h1 class="fw-bold">Wedding Event</h1>
+          </div>
+          </div>
+        </div>
+
+      <div class="col-12 col-lg-8">
+        <div  class="s2-img order-2 order-lg-0 mt-4 mt-lg-0 rounded-4 position-relative overflow-hidden">
+        <img src="./images/celebrate/img-2.jpg" class="img-fluid object-fit-cover w-100 h-100" alt="img2">
+        <div class="overlay position-absolute h-100 w-100 d-flex flex-column justify-content-center align-items-center overflow-hidden">
+          <h1 class="fw-bold">Corporate Event</h1>
+          </div>
+          </div>
+          </div>
+      
+        <div class="col-md-6">
+          <div class="s2-img mt-4 order-1 order-md-0 rounded-4 h-100 position-relative overflow-hidden">
+            <img src="./images/celebrate/img-3.jpg" class="img-fluid s2-img2 h-100 w-100 object-fit-cover" alt="img">
+            <div class="overlay position-absolute h-100 w-100 d-flex flex-column justify-content-center align-items-center overflow-hidden">
+          <h1 class="fw-bold ">Graduation Party Event</h1>
+          </div>
+          </div>
+        </div>
+
+        <div class="col-md-6  mt-4 mt-md-0">
+          <div class="s2-img mt-4 order-2 order-md-0 rounded-4 h-100 position-relative overflow-hidden">
+            <img src="./images/celebrate/img-4.jpg" class="img-fluid s2-img2 w-100 h-100 object-fit-cover" alt="img">
+            <div class="overlay position-absolute h-100 w-100 d-flex flex-column justify-content-center align-items-center overflow-hidden">
+          <h1 class="fw-bold">Baby Shower Event</h1>
+          </div>
+          </div>
+        </div>
+        
+      </div>
+      </div> 
+     
+    </div>
+   </section>
+
+   <!-- s3 about us-->
+   <section class="section">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 col-lg-5 order-2 order-lg-0 mt-5 mt-lg-0">
+          <h1 class="title fs-1 fw-semibold text-gradient">About Us</h1>
+          <p>At Event Master, we turn your special moments into unforgettable experiences. From weddings and corporate events to private parties, our creative team delivers full-service planning with a personal touch.</p>
+
+          <p>We handle everything—from décor and venue selection to entertainment and logistics—ensuring a smooth, stress-free event that reflects your style. Let us help you create memories that last a lifetime.</p>
+          
+          <a href="./about.html" class="btn btn-lg btn-gradiant">Learn More</a>
+        </div>
+
+        <div class="col-12 col-lg-5 offset-lg-2 position-relative order-1 order-lg-0">
+          <div class="frame-div position-relative">
+              <div class="about-img-2"></div>
+            <img src="./images/s3-img1.jpg" alt="img" class="img-fluid rounded-5">
+
+          </div>
+        
+        </div>
+      </div>
+    </div>
+
+   </section>
+
+   <!-- s4 events-->
+    <section class="section sec-bg-color">  
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-12 col-md-10 text-center">
+              <h1 class="title fw-semibold fs-1 text-gradient">Our Events</h1>
+              <h3 class="fs-3 text-gradient">Crafting moments, creating memories — one unforgettable event at a time</h3>
+          </div>
+        </div>
+
+        <div class="row mt-3">
+
+          <!-- event1 -->
+          <div class="col-12 col-md-6 col-lg-4 mt-4 ">
+            <div class="s4-img rounded-4">
+              <img src="./images/event/img-1.jpg" alt="img" class="event-photo-img img-fluid object-fit-cover h-100 w-100">
+
+               <div class="corner-frame">
+                  <div class="br"></div>
+                  <div class="bl"></div>
+              </div>
+
+              <div class="overlay"></div>
+              <div class="caption">
+                  <h1 >Engagement</h1>
+                  <a href="./event.html#engag"><i class="fa-solid fa-arrow-right text-center"></i></a>
+              </div>
+              
+            </div>
+          </div>
+
+          <!-- event2 -->
+          <div class="col-12 col-md-6 col-lg-4 mt-4  ">
+           <div class="s4-img rounded-4">
+              <img src="./images/event/img-2.jpg" alt="img" class="event-photo-img img-fluid object-fit-cover h-100 w-100">
+
+              <div class="corner-frame">
+                  <div class="br"></div>
+                  <div class="bl"></div>
+              </div>
+
+              <div class="overlay"></div>
+              <div class="caption">
+                   <h1>Indian-Wedding</h1>
+                  <a href="./event.html#indian-wed"><i class="fa-solid fa-arrow-right text-center"></i></a>
+              </div>
+              
+            </div>
+          </div>
+
+            <!-- event3 -->
+          <div class="col-12 col-md-6 col-lg-4 mt-4 ">
+            <div class="s4-img rounded-4">
+              <img src="./images/event/img-3.jpg" alt="img" class="event-photo-img img-fluid object-fit-cover h-100 w-100">
+
+               <div class="corner-frame">
+                  <div class="br"></div>
+                  <div class="bl"></div>
+              </div>
+
+              <div class="overlay"></div>
+              <div class="caption">
+                   <h1>Western  Wedding</h1>
+                  <a href="./event.html#western-wed"><i class="fa-solid fa-arrow-right text-center"></i></a>
+              </div>
+
+            </div>
+          </div>
+       
+          <!-- event4 -->
+          <div class="col-12 col-md-6 col-lg-4 mt-4  ">
+            <div class="s4-img rounded-4">
+              <img src="./images/event/img-4.jpg" alt="img" class="event-photo-img img-fluid object-fit-cover h-100 w-100">
+
+              <div class="corner-frame">
+                  <div class="br"></div>
+                  <div class="bl"></div>
+              </div>
+
+              <div class="overlay"></div>
+              <div class="caption">
+                   <h1>Birthday Party</h1>
+                  <a href="./event.html#birthday"><i class="fa-solid fa-arrow-right text-center"></i></a>
+              </div>
+              
+        
+            </div>
+          </div>
+
+          <!-- event5 -->
+          <div class="col-12 col-md-6 col-lg-4 mt-4  ">
+           <div class="s4-img rounded-4">
+              <img src="./images/event/img-5.jpg" alt="img" class="event-photo-img img-fluid object-fit-cover h-100 w-100">
+
+               <div class="corner-frame">
+                  <div class="br"></div>
+                  <div class="bl"></div>
+              </div>
+
+              <div class="overlay"></div>
+              <div class="caption">
+                   <h1>Corporate Party</h1>
+                  <a href="./event.html#corporate"><i class="fa-solid fa-arrow-right text-center"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- event6 -->
+          <div class="col-12 col-md-6 col-lg-4 mt-4  ">
+            <div class="s4-img rounded-4">
+              <img src="./images/event/img-6.jpg" alt="img" class="event-photo-img img-fluid object-fit-cover h-100 w-100">
+               <div class="corner-frame">
+                  <div class="br"></div>
+                  <div class="bl"></div>
+              </div>
+
+              <div class="overlay"></div>
+              <div class="caption">
+                   <h1>Concert Party</h1>
+                  <a href="./event.html#concert"><i class="fa-solid fa-arrow-right text-center"></i></a>
+              </div>
+            </div>
+          </div>
+          
+          <!-- event7 -->
+          <div class="col-12 col-md-6 col-lg-4 mt-4  ">
+            <div class="s4-img rounded-4">
+              <img src="./images/event/img-7.jpg" alt="img" class="event-photo-img img-fluid object-fit-cover h-100 w-100">
+               <div class="corner-frame">
+                  <div class="br"></div>
+                  <div class="bl"></div>
+              </div>
+
+              <div class="overlay"></div>
+              <div class="caption">
+                   <h1>Graduation Ceremoney</h1>
+                  <a href="./event.html#graduation"><i class="fa-solid fa-arrow-right text-center"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- event8 -->
+          <div class="col-12 col-md-6 col-lg-4 mt-4 ">
+           <div class="s4-img rounded-4">
+              <img src="./images/event/img-8.jpg" alt="img" class="event-photo-img img-fluid object-fit-cover h-100 w-100">
+               <div class="corner-frame">
+                  <div class="br"></div>
+                  <div class="bl"></div>
+              </div>
+
+              <div class="overlay"></div>
+              <div class="caption">
+                   <h1>Culture Events</h1>
+                  <a href="./event.html#culture"><i class="fa-solid fa-arrow-right text-center"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- event9 -->
+          <div class="col-12 col-md-6 col-lg-4 mt-4  ">
+            <div class="s4-img rounded-4">
+              <img src="./images/event/img-9.jpg" alt="img" class="event-photo-img img-fluid object-fit-cover h-100 w-100">
+               <div class="corner-frame">
+                  <div class="br"></div>
+                  <div class="bl"></div>
+              </div>
+
+              <div class="overlay"></div>
+              <div class="caption">
+                   <h1>Baby Shower Ceremoney</h1>
+                  <a href="./event.html#baby-shower"><i class="fa-solid fa-arrow-right text-center"></i></a>
+              </div>
+            </div>
+          </div>
+        
+          <!-- event10 -->
+          <div class="col-12 col-md-6 col-lg-4 mt-4  ">
+            <div class="s4-img rounded-4">
+              <img src="./images/event/img-10.jpg" alt="img" class="event-photo-img img-fluid object-fit-cover h-100 w-100">
+               <div class="corner-frame">
+                  <div class="br"></div>
+                  <div class="bl"></div>
+              </div>
+
+              <div class="overlay"></div>
+              <div class="caption">
+                   <h1>Dj Party</h1>
+                  <a href="./event.html#dj"><i class="fa-solid fa-arrow-right text-center"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- event11 -->
+          <div class="col-12 col-md-6 col-lg-4 mt-4 ">
+           <div class="s4-img rounded-4">
+              <img src="./images/event/img-11.jpg" alt="img" class="event-photo-img img-fluid object-fit-cover h-100 w-100">
+               <div class="corner-frame">
+                  <div class="br"></div>
+                  <div class="bl"></div>
+              </div>
+
+              <div class="overlay"></div>
+              <div class="caption">
+                   <h1>Reception Party</h1>
+                  <a href="./event.html#reception"><i class="fa-solid fa-arrow-right text-center"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- event12 -->
+          <div class="col-12 col-md-6 col-lg-4 mt-4  ">
+            <div class="s4-img rounded-4">
+              <img src="./images/event/img-12.jpg" alt="img" class=" event-photo-imgimg-fluid object-fit-cover h-100 w-100">
+               <div class="corner-frame">
+                  <div class="br"></div>
+                  <div class="bl"></div>
+              </div>
+
+              <div class="overlay"></div>
+              <div class="caption">
+                   <h1>Other Events</h1>
+                  <a href="./event.html#other"><i class="fa-solid fa-arrow-right text-center"></i></a>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+        
+
+      </div>
+    </section>
+
+    <!-- s5 video image-->
+     <section class="section bg-img">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-12 col-md-6 order-1 order-md-0 ">
+              <div class="position-relative z-1">
+              <h2 class="title fs-1 fw-semibold text-gradient"> Crafting Moments, Creating Magic!</h2>
+              <h5 class="fs-4 text-gradient">Start Your Celebration Now! </h5>
+              <p class="mt-3 ">Step into a world where every event becomes an unforgettable experience. From dazzling weddings to corporate galas, we design, curate, and elevate your special occasions with unmatched style and precision. Let your moments shine brighter with our innovative event management solutions-where dreams turn into celebrations.</p>
+              <a href="./contact.html" class="btn btn-lg btn-gradiant">Let’s Get Started</a>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 order-1 order-md-0 ">
+              <div class="text-center justify-content-center position-relative z-1 mt-5 mt-md-0">
+                  <div class="play-btn-wrapper">
+                    <div class="pulse-ring"></div>
+                    <div class="pulse-ring"></div>
+                    <div class="pulse-ring"></div>
+                    <a href="https://www.youtube.com/" target="_blank">
+                      <i class="fa-solid fa-circle-play play-img"></i>
+                    </a>
+                  </div>
+                </div>
+
+            </div>
+
+          </div>
+        </div>
+     </section>
+
+     <!-- s6 process-->
+      <section class="section ">
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-12 col-md-9 text-center">
+              <h1 class="title fs-1 fw-semibold text-gradient">From Dream to Reality: Our Approach</h1>
+            </div>
+          </div>
+       
+          <div class="row mt-3">
+            <!-- card1 -->
+            <div class=" col-12 col-md-6">
+              <div class="card process-card card-hover-effect position-relative">
+                <div class="card-body z-2">
+                <div class="step-number text-light fw-normal">01</div>
+                <div class="pros-img d-flex justify-content-center mt-3">
+                      <div class="img-div justify-content-center align-items-center px-3 py-2 rounded-bottom-circle">
+                        <i class="ri-money-dollar-circle-line pros-icon"></i>
+                    </div>
+                  </div>
+                <div class="mt-3 text-center">
+                  <h3>Understand Your Vision & Budget</h3>
+                  <p class="mt-3">We begin by learning your event goals and budget—this is our foundation for everything.</p>
+                </div>
+              </div>
+              </div>
+            </div>
+
+            <!-- card2 -->
+            <div class="col-12 col-md-6 mt-4 mt-md-0"> 
+               <div class="card process-card card-hover-effect position-relative">
+                <div class="card-body z-2">
+                <div class="step-number text-light fw-normal">02</div>
+                <div class="pros-img d-flex justify-content-center mt-3">
+                      <div class="img-div justify-content-center align-items-center px-3 py-2 rounded-bottom-circle">
+                        <i class="ri-list-check-3 pros-icon"></i>
+                    </div>
+                  </div>
+                <div class="mt-3 text-center">
+                  <h3>Plan With in Budget </h3>
+                  <p class="mt-3">We begin by learning your event goals and budget—this is our foundation for everything.</p>
+                </div>
+              </div>
+              </div>
+            </div>
+          
+             <!-- card3 -->
+            <div class="col-12 col-md-6 mt-4">
+               <div class="card process-card card-hover-effect position-relative">
+                <div class="card-body z-2">
+                <div class="step-number text-light fw-normal">03</div>
+                <div class="pros-img d-flex justify-content-center mt-3">
+                      <div class="img-div justify-content-center align-items-center px-3 py-2 rounded-bottom-circle">
+                        <i class="ri-refresh-line pros-icon"></i>
+                    </div>
+                  </div>
+                <div class="mt-3 text-center">
+                  <h3>Execute Flawlessly</h3>
+                  <p class="mt-3">We begin by learning your event goals and budget—this is our foundation for everything.</p>
+                </div>
+              </div>
+              </div>
+            </div>
+
+            <!-- card4 -->
+            <div class="col-12 col-md-6 mt-4 ">
+               <div class="card process-card card-hover-effect position-relative">
+                <div class="card-body z-2">
+                <div class="step-number text-light fw-normal">04</div>
+                <div class="pros-img d-flex justify-content-center mt-3">
+                      <div class="img-div justify-content-center align-items-center px-3 py-2 rounded-bottom-circle">
+                       <i class="ri-star-smile-line pros-icon"></i>
+                    </div>
+                  </div>
+                <div class="mt-3 text-center">
+                  <h3>Review & Optimize</h3>
+                  <p class="mt-3">We begin by learning your event goals and budget—this is our foundation for everything.</p>
+                </div>
+              </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- s7 services -->
+       <section class="section sec-bg-color"> 
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-12 col-md-9 text-center">
+              <h1 class="title fw-semibold fs-1 text-gradient">Our Services</h1>
+              <h4 class="fs-4 text-gradient">Where Every Detail Meets Perfection</h4>
+            </div>
+          </div>
+
+          <div class="row mt-4 ">
+            <!-- card1 -->
+              <div class="col-12 col-md-6 col-lg-4 ">
+                  <div class=" card service-card p-4 h-100">
+                    <div class="card-body text-center">
+
+                     <div class="svg-corner-frame">
+                          <img src="./images/svgs/invitation-card.svg" alt="Framed Image" class="img-fluid svg-img" />
+                          <!--  corner lines -->
+                          <div class="corner-line corner-tl-1"></div>
+                          <div class="corner-line corner-tl-2"></div>
+                          <div class="corner-line corner-br-1"></div>
+                          <div class="corner-line corner-br-2"></div>
+                        </div>
+
+                    <h4 class="fw-bolder my-3"> Custom Invitation Designs</h4>
+                    <p>Personalized invitation cards crafted to reflect your event’s theme, setting the perfect tone from the very first impression.</p>
+                    </div>
+                  </div>
+                </div> 
+
+                <!-- card2 -->
+                <div class="col-12 col-md-6 col-lg-4 mt-4 mt-md-0">
+                  <div class="card service-card p-4 h-100">
+                    <div class="card-body">
+                    <div class="svg-corner-frame">
+                          <img src="./images/svgs/decorations.svg" alt="Framed Image" class="img-fluid svg-img" />
+                          <!--  corner lines -->
+                          <div class="corner-line corner-tl-1"></div>
+                          <div class="corner-line corner-tl-2"></div>
+                          <div class="corner-line corner-br-1"></div>
+                          <div class="corner-line corner-br-2"></div>
+                        </div>
+
+                     <h4 class="fw-bolder my-3">Stunning Event Decor</h4>
+                    <p>Transform your venue with creative themes, elegant floral arrangements, lighting, and custom setups that bring your vision to life.</p>
+                   </div>
+                  </div>
+                </div> 
+
+                <!-- card3 -->
+                <div class="col-12 col-md-6 col-lg-4 mt-4 mt-lg-0">
+                  <div class="card service-card p-4 h-100">
+                    <div class="card-body">
+                   <div class="svg-corner-frame">
+                          <img src="./images/svgs/dress.svg" alt="Framed Image" class="img-fluid svg-img" />
+                          <!--  corner lines -->
+                          <div class="corner-line corner-tl-1"></div>
+                          <div class="corner-line corner-tl-2"></div>
+                          <div class="corner-line corner-br-1"></div>
+                          <div class="corner-line corner-br-2"></div>
+                        </div>
+
+                     <h4 class="fw-bolder my-3">Elegant Attire & Styling</h4>
+                    <p>Choose from a curated collection of designer outfits and professional styling services to make you and your guests look spectacular.</p>
+                    </div>
+                  </div>
+                </div> 
+
+                <!-- card4 -->     
+              <div class="col-12 col-md-6 col-lg-4 mt-4 ">
+                  <div class="card service-card p-4 h-100">
+                    <div class="card-body">
+                    <div class="svg-corner-frame">
+                          <img src="./images/svgs/photoshoot.svg" alt="Framed Image" class="img-fluid svg-img" />
+                          <!--  corner lines -->
+                          <div class="corner-line corner-tl-1"></div>
+                          <div class="corner-line corner-tl-2"></div>
+                          <div class="corner-line corner-br-1"></div>
+                          <div class="corner-line corner-br-2"></div>
+                        </div>
+
+                     <h4 class="fw-bolder my-3">Capture Every Moment</h4>
+                    <p>Professional photography and videography services to immortalize your special day with stunning visuals and cinematic storytelling.</p>
+                   </div>
+                  </div>
+                </div> 
+                
+                <!-- card5 -->
+                <div class="col-12 col-md-6 col-lg-4 mt-4 ">
+                  <div class=" card service-card p-4 h-100">
+                    <div class="card-body">
+                   <div class="svg-corner-frame">
+                          <img src="./images/svgs/food.svg" alt="Framed Image" class="img-fluid svg-img" />
+                          <!--  corner lines -->
+                          <div class="corner-line corner-tl-1"></div>
+                          <div class="corner-line corner-tl-2"></div>
+                          <div class="corner-line corner-br-1"></div>
+                          <div class="corner-line corner-br-2"></div>
+                        </div>
+
+                     <h4 class="fw-bolder my-3">Exquisite Catering Services</h4>
+                    <p>Delight your guests with customized menus, gourmet cuisine, and impeccable service tailored to your event’s style and preferences.</p>
+                   </div>
+                  </div>
+                </div> 
+
+                <!-- card6 -->
+                <div class="col-12 col-md-6 col-lg-4 mt-4 ">
+                  <div class="card service-card p-4 h-100">
+                    <div class="card-body">
+                    <div class="svg-corner-frame">
+                          <img src="./images/svgs/hotel.svg" alt="Framed Image" class="img-fluid svg-img" />
+                          <!--  corner lines -->
+                          <div class="corner-line corner-tl-1"></div>
+                          <div class="corner-line corner-tl-2"></div>
+                          <div class="corner-line corner-br-1"></div>
+                          <div class="corner-line corner-br-2"></div>
+                        </div>
+
+                    <h4 class="fw-bolder my-3">Comfortable Stays & Venues</h4>
+                    <p>Partnered with top hotels to provide convenient accommodation options and elegant event spaces to suit every budget.</p>
+                    </div>
+                  </div>
+                </div> 
+
+               <div class="d-flex justify-content-center mt-4">
+                      <a href="./service.html" class="btn btn-lg btn-gradiant">See more</a>
+               </div>
+          
+        </div>
+        </div>
+       </section>
+
+       <!-- s8 gallery-->
+        <section class="section">
+          <div class="container">
+            <div class="row justify-content-center">
+              <div class="col-12 col-md-9 text-center">
+                <h1 class="title fs-1 fw-semibold text-gradient">Unforgettable Celebrations</h1>
+                <h5 class=" fs-4 text-gradient">Step into the scenes where creativity meets coordination — turning dreams into dazzling realities</h5>
+              </div>
+            </div>
+
+              <!-- row 1 -->
+          <div class="row mt-5">
+            <div class="swiper gallary-swiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="./images/gallary/img-1.jpg" alt="...1" 
+                  class="img-fluid gallary-img"></div>
+                <div class="swiper-slide"><img src="./images/gallary/img-3.jpg" alt="...2" 
+                  class="img-fluid gallary-img"></div>
+                <div class="swiper-slide"><img src="./images/gallary/img-5.jpg" alt="...3" 
+                  class="img-fluid gallary-img"></div>
+                <div class="swiper-slide"><img src="./images/gallary/img-7.jpg" alt="...4" 
+                  class="img-fluid gallary-img"></div>
+                <div class="swiper-slide"><img src="./images/gallary/img-9.jpg" alt="...5" 
+                  class="img-fluid gallary-img"></div>
+                <div class="swiper-slide"><img src="./images/gallary/img-11.jpg" alt="...6" class="img-fluid gallary-img"></div>
+                <div class="swiper-slide"><img src="./images/gallary/img-13.jpg" alt="...7" class="img-fluid gallary-img"></div>
+                <div class="swiper-slide"><img src="./images/gallary/img-15.jpg" alt="...8" class="img-fluid gallary-img"></div>
+                <div class="swiper-slide"><img src="./images/gallary/img-17.jpg" alt="...9" class="img-fluid gallary-img"></div>
+                 <div class="swiper-slide"><img src="./images/gallary/img-19.jpg" alt="...10" class="img-fluid gallary-img"></div>
+              </div>
+            </div>
+          </div>
+       
+
+             <!-- row 2 -->  
+              <div class="row mt-5">
+               <div class="swiper gallary-swiper" dir="rtl">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="./images/gallary/img-2.jpg" alt="...1" class="img-fluid gallary-img"></div>
+                <div class="swiper-slide"><img src="./images/gallary/img-4.jpg" alt="...2" class="img-fluid gallary-img"></div>
+                <div class="swiper-slide"><img src="./images/gallary/img-6.jpg" alt="...3" class="img-fluid gallary-img"></div>
+                <div class="swiper-slide"><img src="./images/gallary/img-8.jpg" alt="...4" class="img-fluid gallary-img"></div>
+                <div class="swiper-slide"><img src="./images/gallary/img-10.jpg" alt="...5" class="img-fluid gallary-img"></div>
+                <div class="swiper-slide"><img src="./images/gallary/img-12.jpg" alt="...6" class="img-fluid gallary-img"></div>
+                <div class="swiper-slide"><img src="./images/gallary/img-14.jpg" alt="...7" class="img-fluid gallary-img"></div>
+                <div class="swiper-slide"><img src="./images/gallary/img-16.jpg" alt="...8" class="img-fluid gallary-img"></div>
+                <div class="swiper-slide"><img src="./images/gallary/img-18.jpg" alt="...9" class="img-fluid gallary-img"></div>
+                 <div class="swiper-slide"><img src="./images/gallary/img-20.jpg" alt="...10" class="img-fluid gallary-img"></div>
+              </div>
+           </div>
+            </div>
+            
+          </div>
+        </section>
+
+        <!-- s9 partners-->
+         <section class="section sec-bg-color">
+          <div class="container">
+            <div class="row justify-content-center">
+              <div class="col-12 col-md-9 text-center">
+                <h1 class="title fs-1 fw-semibold text-gradient">Partners in Celebration</h1>
+                <h5 class="fs-4 text-gradient">Together with our trusted collaborators, we turn visions into seamless, spectacular events</h5>
+              </div>
+            </div>
+
+            <div class="row mt-5">
+              <div class="d-flex flex-wrap gap-5 justify-content-center">
+                <img src="./images/01_brand.png" alt="brand-logo" class="img-fluid">
+                 <img src="./images/02_brand.png" alt="brand-logo" class="img-fluid">
+                  <img src="./images/03_brand.png" alt="brand-logo" class="img-fluid">
+                   <img src="./images/04_brand.png" alt="brand-logo" class="img-fluid">
+                    <img src="./images/05_brand.png" alt="brand-logo" class="img-fluid"> 
+                     <img src="./images/06_brand.png" alt="brand-logo" class="img-fluid">
+                       <img src="./images/01_brand.png" alt="brand-logo" class="img-fluid">
+                 <img src="./images/02_brand.png" alt="brand-logo" class="img-fluid">
+                  <img src="./images/03_brand.png" alt="brand-logo" class="img-fluid">
+                   <img src="./images/04_brand.png" alt="brand-logo" class="img-fluid">
+                    <img src="./images/05_brand.png" alt="brand-logo" class="img-fluid"> 
+                     <img src="./images/06_brand.png" alt="brand-logo" class="img-fluid">
+              </div>
+            </div>
+          </div>
+         </section>
+
+        <!-- s10 blogs -->
+         <section class="section">
+          <div class="container">
+            <div class="row justify-content-center">
+              <div class="col-md-9 text-center">
+                <h1 class="title fs-1 fw-semibold text-gradient">The Event Edit by Event Master</h1>
+              </div>
+            </div>
+
+            <div class="row mt-4 justify-content-center">
+              <!-- blog-1 -->
+              <div class="col-md-6 col-lg-4 mt-3">
+                <div class="card blog-card h-100 overflow-hidden">
+                  <div class="upper-info position-relative">
+                    <img src="./images/s10-1.jpg" alt="img" class="img-fluid object-fit-cover card-img-top blog-img ">
+                    <div class="inner-info position-absolute">
+                     <span class="p-2">24 Sep 2025</span>
+                    </div>
+                    </div>
+                  <div class="card-body mt-2">
+                     <h4>Sparkle, Rings & Promises</h4>
+                    <p> An unforgettable celebration marking the beginning of forever.</p>
+                     <div class="card-footer">
+                         <a href="./blog.html">Read More <i class="fa-solid fa-arrow-right ms-1 arrow-icon"></i></a>
+                      </div>
+                    
+                  
+                  </div>
+                </div>
+              </div>
+
+              <!-- blog-2 -->
+               <div class="col-md-6 col-lg-4 mt-3">
+                <div class="card blog-card h-100 overflow-hidden">
+                  <div class="upper-info position-relative">
+                    <img src="./images/s10-2.jpg" alt="img" class="img-fluid object-fit-cover card-img-top blog-img">
+                    <div class="inner-info position-absolute">
+                     <span class="p-2"> 19 Jun 2024</span>
+                    </div>
+                    </div>
+                  <div class="card-body mt-2">
+                     <h4>Tradition Meets Elegance</h4>
+                    <p> A divine Tamil wedding blending rituals, colors, and pure emotion.</p>
+                     <div class="card-footer">
+                         <a href="./blog.html">Read More <i class="fa-solid fa-arrow-right arrow-icon"></i></a>
+                      </div>
+                    
+                  
+                  </div>
+                </div>
+              </div>
+
+              <!-- blog-3 -->
+               <div class="col-md-6 col-lg-4 mt-3">
+                <div class="card blog-card h-100 overflow-hidden">
+                  <div class="upper-info position-relative">
+                    <img src="./images/s10-3.jpg" alt="img" class="img-fluid object-fit-cover card-img-top blog-img">
+                    <div class="inner-info position-absolute">
+                     <span class="p-2">25 Feb 2024</span>
+                    </div>
+                    </div>
+                  <div class="card-body mt-2">
+                     <h4>Blushing Bride in Bloom  </h4>
+                    <p>A chic and cheerful bridal shower filled with laughter and love.</p>
+                     <div class="card-footer">
+                         <a href="./blog.html">Read More <i class="fa-solid fa-arrow-right arrow-icon"></i></a>
+                      </div>
+                    
+                  
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+         </section>
+
+         <!-- s11 faqs -->
+          <section class="section bg-light" id="faqs">
+            <div class="container">
+              
+              <div class="row justify-content-center">
+                <div class="col-lg-5 d-none d-lg-block">
+                  <div class="mt-5">
+                    <img src="./images/freepik2.jpg" alt="imggg" class="img-fluid h-100">
+                  </div>
+                </div>
+
+
+                <div class="col-12 col-lg-6 offset-lg-1 text-center">
+                    <div class=" mb-4">
+                      <h1 class="title fs-1 fw-semibold text-gradient">Frequently Asked Questions</h1>
+                      <h5 class="text-gradient">Got questions? We’ve got answers. Find everything you need to know about our event planning services.</h5>
+                    </div>
+
+              <div class="accordion" id="faqAccordion">
+    
+                  <div class="accordion-item">
+                    <h2 class="accordion-header" id="faq1">
+                      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#answer1" aria-expanded="true" aria-controls="answer1">
+                        <h5>What types of events do you specialize in?</h5>
+                      </button>
+                    </h2>
+                    <div id="answer1" class="accordion-collapse collapse show" aria-labelledby="faq1" data-bs-parent="#faqAccordion">
+                      <div class="accordion-body text-start">
+                        We specialize in weddings, corporate events, birthday parties, social gatherings, and brand launches — tailored to your vision and goals.
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                      <h2 class="accordion-header" id="faq2">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#answer2" aria-expanded="false" aria-controls="answer2">
+                         <h5> Do you offer customized event packages?</h5>
+                        </button>
+                      </h2>
+                      <div id="answer2" class="accordion-collapse collapse" aria-labelledby="faq2" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body text-start">
+                          Yes, all our packages are fully customizable based on your budget, theme, guest count, and service requirements.
+                        </div>
+                      </div>
+                    </div>
+
+                  <div class="accordion-item">
+                    <h2 class="accordion-header" id="faq3">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#answer3" aria-expanded="false" aria-controls="answer3">
+                       <h5> How far in advance should I book your services?</h5>
+                      </button>
+                    </h2>
+                    <div id="answer3" class="accordion-collapse collapse" aria-labelledby="faq3" data-bs-parent="#faqAccordion">
+                      <div class="accordion-body text-start">
+                        We recommend booking at least 2–3 months in advance. However, we also accommodate last-minute bookings depending on availability.
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                      <h2 class="accordion-header" id="faq4">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#answer4" aria-expanded="false" aria-controls="answer4">
+                         <h5>Do you handle venue selection and vendor coordination?</h5> 
+                        </button>
+                      </h2>
+                      <div id="answer4" class="accordion-collapse collapse" aria-labelledby="faq4" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body text-start">
+                          Absolutely! We offer end-to-end planning which includes venue scouting, vendor coordination, logistics, and day-of-event management.
+                        </div>
+                      </div>
+                    </div>
+
+                   <div class="accordion-item">
+      <h2 class="accordion-header" id="faq5">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#answer5" aria-expanded="false" aria-controls="answer5">
+         <h5> What safety measures do you take for events?</h5>
+        </button>
+      </h2>
+      <div id="answer5" class="accordion-collapse collapse" aria-labelledby="faq5" data-bs-parent="#faqAccordion">
+        <div class="accordion-body text-start">
+          We ensure proper crowd control, emergency protocols, and hygiene standards at all events, including backup plans for unforeseen situations.
+        </div>
+      </div>
+                   </div>
+
+            </div>
+           </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- footer -->
+       <footer class="bg-dark text-white">
+        <div class="container pt-5">
+          <div class="row">
+            <div class="col-12 col-md-6 col-lg-3">
+               <img src="./images/logo.png" alt="logo" class="img-fluid">
+
+              <div class="info d-flex flex-column gap-2">
+                <div>
+                <i class="fa-solid fa-envelope"></i>
+                 event-master@gmail.com
+                </div>
+
+                <div>
+                <i class="fa-solid fa-phone"></i>
+                 +61 00000-11111
+                </div>
+
+              </div>
+
+              <div class="icon-div mt-3">
+                <h5>Follow Us :</h5>
+                <div class="d-flex gap-3">
+                  <div class=" icon-back d-flex justify-content-center align-items-center">
+                    <a href="https://www.instagram.com"><i class="fa-brands fa-instagram"></i></a>
+                     </div>
+
+                     <div class=" icon-back d-flex justify-content-center align-items-center">
+                    <a href="https://www.facebook.com"><i class="fa-brands fa-facebook-f"></i></a>
+                     </div>
+
+                     <div class=" icon-back d-flex justify-content-center align-items-center ">
+                      <a href="https://www.youtube.com"><i class="fa-brands fa-youtube"></i></a>
+                     </div>
+
+                      <div class=" icon-back d-flex justify-content-center align-items-center">
+                        <a href="https://in.pinterest.com"> <i class="fa-brands fa-pinterest-p"></i></a>
+                     </div>
+                </div>
+              </div>
+
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4 offset-lg-1 mt-4 mt-lg-0">
+              <div class="row">
+                <div class="col-6">
+
+                  <div class="link1">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                      <a href="./index.html"><li>Home</li></a>
+                      <a href="./portfolio.html"><li>portfolio</li></a>
+                      <a href="./about.html"><li>About us</li></a> 
+                      <a href="./service.html"><li>services</li></a>
+                    </ul>
+                  </div>
+
+                </div>
+
+                <div class="col-6">
+
+                  <div class="link2">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                      <a href="./contact.html"><li>Contact</li></a>
+                      <a href="./pricing.html"><li>Pricing</li></a>
+                      <a href="./blog.html"><li>Blogs</li></a> 
+                      <a href="./event.html"><li>Events</li></a>
+                    </ul>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-4 text-center ">
+              <div class="location map-responsive rounded-3 overflow-hidden">
+                <h5><i class="fa-solid fa-map-pin"></i> Location :</h5>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d25206.585897032473!2d144.9973399538833!3d-37.84102381456089!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad64270233922c7%3A0x5045675218cd9b0!2sToorak%20VIC%203142%2C%20Australia!5e0!3m2!1sen!2sin!4v1747977689379!5m2!1sen!2sin"  height="150"  referrerpolicy="no-referrer-when-downgrade"></iframe>
+              </div>
+            </div>
+          </div>
+
+          <!-- email section -->
+    <div class="row justify-content-center">
+    <div class="col-lg-8 col-md-10 col-sm-12 text-center">
+      <h6>Let’s make your event unforgettable—start by sharing your email.</h6>
+      <form class="mt-3">
+        <div class="row justify-content-center gx-2">
+          <div class="col-12 col-md-7 mb-2 mb-md-0">
+            <input 
+              type="email" class="form-control w-100 form-email" placeholder="Your email-id" 
+              required>
+          </div>
+          <div class="col-5 col-md-auto">
+            <button type="submit" class="btn w-100 form-btn btn-gradiant">
+              Submit
+            </button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+          <hr>
+          <div class="d-flex flex-wrap justify-content-between">
+            <p>All rights reserved &copy; 2025</p>
+            <div class="d-flex justify-content-center gap-3">
+              <p>Terms & conditions</p>
+              <p >Privacy Policy</p>
+            </div>
+          </div>
+
+
+        </div>
+       </footer>
+
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    <script src="./js/script.js"></script>
+
+  
+
+
+</body>
+</html>

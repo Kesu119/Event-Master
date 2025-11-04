@@ -1,0 +1,114 @@
+// helper.scss
+
+body {
+  font-family: $font-family-base;
+  font-size: 20px;
+}
+
+.h1,
+h1 {
+  font-family: $font-family-code;
+}
+
+.section {
+  padding: 100px 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+//background-color
+.sec-bg-color {
+  background-color: lighten($pink, 48%);
+}
+
+//gradient font-color
+.text-gradient {
+  background: $text-gradient;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+//background-gradient
+.bg-gradient-color {
+  background: $bg-gradient;
+  color: $white !important;
+}
+
+//icon-gradient
+.icon-color {
+  background: $icon-gradient;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+.title {
+  font-family: $font-family-code;
+  font-style: normal;
+  line-height: $line-height-base;
+}
+
+.page-bg {
+  background-image: url('../images/svgs/wave-1.svg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+}
+
+//overlay
+.video-container {
+  .overlay {
+    background-color: rgba($gray-900, 0.5);
+  }
+}
+
+//section-2
+.s2-img {
+  .overlay {
+    top: 100%;
+    left: 0;
+    background: rgba($gray-900, 0.6);
+    color: $white;
+    opacity: 0;
+    transition: top 0.5s linear;
+    padding: 20px;
+    text-align: center;
+  }
+
+  &:hover {
+    .overlay {
+      opacity: 1;
+      top: 0;
+    }
+  }
+}
+
+//section-4
+.s4-img {
+  .overlay {
+    position: absolute;
+    background: rgba($gray-900, 0.4);
+    top: 0;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    height: 100%;
+    width: 100%;
+    margin: auto;
+    vertical-align: middle;
+    opacity: 0;
+    transform: scale(0);
+    transition: all 0.5s ease-in-out;
+  }
+
+  &:hover {
+    .overlay {
+      opacity: 1;
+      top: 0;
+      transform: scale(1);
+    }
+  }
+}

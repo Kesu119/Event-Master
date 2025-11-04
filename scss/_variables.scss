@@ -1,0 +1,102 @@
+// variables.scss
+
+// Google fonts
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
+
+// scss-docs-start gray-color-variables
+//new variables
+$white:    #fff;
+$gray-100: #f1f1f1;
+$gray-200: #e9ecef;
+$gray-300: #dee2e6;
+$gray-400: #ced4da;
+$gray-500: #adb5bd;
+$gray-600: #6c757d;
+$gray-700: #495057;
+$gray-800: #212529;
+$gray-900: #161414;
+$black:    #000;
+
+
+// scss-docs-start color-variables
+$blue:    #0d6efd;
+$indigo:  #62245f;
+$purple:  #4b2888;
+$pink:    #df1f8c;
+$red:     #dc3545;
+$orange:  #fd7e14;
+$yellow:  #ffc107;
+$green:   #198754;
+$teal:    #20c997;
+$cyan:    #0dcaf0;
+$golden:  #8e6443;
+
+// scss-docs-end color-variables
+
+$colors: (
+  "blue":       $blue,
+  "indigo":     $indigo,
+  "purple":     $purple,
+  "pink":       $pink,
+  "red":        $red,
+  "orange":     $orange,
+  "yellow":     $yellow,
+  "green":      $green,
+  "teal":       $teal,
+  "cyan":       $cyan,
+  "black":      $black,
+  "white":      $white,
+  "golden":     $golden,
+);
+// scss-docs-end gray-color-variables
+
+$primary:       $blue;
+$secondary:     $gray-600;
+$success:       $green;
+$info:          $cyan;
+$warning:       $yellow;
+$danger:        $red;
+$light:         $gray-100;
+$dark:          $gray-900;
+
+// scss-docs-start theme-color-variables
+$primary:       $green;
+$secondary:     $gray-600;
+$success:       $green;
+$info:          $cyan;
+$warning:       $yellow;
+$danger:        $red;
+$light:         $gray-100;
+$dark:          $gray-900;
+// scss-docs-end theme-color-variables
+
+// scss-docs-start theme-colors-map
+$theme-colors: (
+  "primary":    $primary,
+  "secondary":  $secondary,
+  "success":    $success,
+  "info":       $info,
+  "warning":    $warning,
+  "danger":     $danger,
+  "light":      $light,
+  "dark":       $dark
+);
+// scss-docs-end theme-colors-map
+
+//gradint-color
+$gradient: linear-gradient(45deg, $pink, $purple) ;
+$btn-gradient:linear-gradient(to right,$pink,$purple);
+$text-gradient:linear-gradient(to right,$pink,$purple);
+$bg-gradient:linear-gradient(to right,$pink,$purple);
+$icon-gradient:linear-gradient(to right,$pink,$purple);
+
+// Fonts
+$font-family-base:            "Jost", sans-serif;
+$font-family-code:            "Dancing Script", cursive;
+
+//font-weight
+$font-weight-semibold:        600 ;
+$font-weight-bold:            700 ;
+
+//line-height
+$line-height-base:            1.4 ;

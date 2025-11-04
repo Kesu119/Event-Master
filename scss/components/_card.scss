@@ -1,0 +1,331 @@
+//crad scss
+
+//section-6
+.card {
+  &.process-card {
+    border: 1px solid lighten($white, 10%);
+    box-shadow: 0 10px 20px rgba($gray-900 , 0.4);
+    &.card-hover-effect {
+      background-color: $white;
+      color: $black;
+      overflow: hidden;
+      &::before {
+        content: "";
+        background-image: linear-gradient(45deg, $pink, $purple);
+        height: 20px;
+        width: 20px;
+        opacity: 0.1;
+        position: absolute;
+        top: 50px;
+        left: 0px;
+        right: 0px;
+        margin: 0 auto;
+        transition: 0.5s ease-in-out;
+        border-radius: 7px;
+      }
+    }
+    .img-div {
+      background-color: darken($pink, 10%);
+      .pros-icon {
+        font-size: 50px;
+        color: $white;
+      }
+    }
+    .step-number {
+      position: absolute;
+      top: -20px;
+      left: 10px;
+      font-size: 80px;
+      opacity: 20px;
+    }
+    &:hover {
+      &::before {
+        height: 100%;
+        width: 100%;
+        right: 0px;
+        bottom: 0px;
+        top: 0px;
+        left: 0px;
+        opacity: 1;
+      }
+      .img-div, .pros-icon {
+        background-color: $white;
+        color: $black;
+      }
+      .step-number {
+        opacity: 90px;
+      }
+      h3, p {
+        color: $white;
+      }
+    }
+  }
+
+  //section-7
+
+  &.service-card {
+    height: 100%;
+    background-color: $white;
+    border: 1px solid lighten($white, 10%);
+    text-align: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba($gray-900, 0.5);
+
+    .svg-corner-frame {
+      position: relative;
+      display: inline-block;
+      padding: 24px;
+
+      .svg-img {
+        width: 100px;
+      }
+
+      .corner-line {
+        position: absolute;
+        background: linear-gradient(to right, $pink, $purple);
+
+        &.corner-tl-1 {
+          top: 0;
+          left: 0;
+          width: 160px;
+          height: 2px;
+
+          &::after {
+            content: "";
+            position: absolute;
+            top: 4px;
+            left: 4px;
+            width: 140px;
+            height: 2px;
+            background: linear-gradient(to right, $pink, $purple);
+          }
+        }
+
+        &.corner-tl-2 {
+          top: 0;
+          left: 0;
+          width: 2px;
+          height: 160px;
+
+          &::after {
+            content: "";
+            position: absolute;
+            top: 4px;
+            left: 4px;
+            width: 2px;
+            height: 140px;
+            background: linear-gradient(to right, $pink, $purple);
+          }
+        }
+
+        &.corner-br-1 {
+          bottom: 0;
+          right: 0;
+          width: 160px;
+          height: 2px;
+
+          &::after {
+            content: "";
+            position: absolute;
+            bottom: 4px;
+            right: 4px;
+            width: 140px;
+            height: 2px;
+            background: linear-gradient(to right, $pink, $purple);
+          }
+        }
+
+        &.corner-br-2 {
+          bottom: 0;
+          right: 0;
+          width: 2px;
+          height: 160px;
+
+          &::after {
+            content: "";
+            position: absolute;
+            bottom: 4px;
+            right: 4px;
+            width: 2px;
+            height: 140px;
+            background: linear-gradient(to right, $pink, $purple);
+          }
+        }
+      }
+    }
+
+    &:hover {
+      transform: translateY(-20px);
+      box-shadow: 0 10px 10px rgba($gray-900, 0.4);
+    }
+  }
+
+
+  //section-10
+
+  &.blog-card {
+    border: 1px solid lighten($white, 10%);
+    box-shadow: 0 10px 20px rgba($gray-900, 0.3);
+    .blog-img {
+      transition: transform 0.4s ease;
+    }
+
+    .inner-info {
+      background: linear-gradient(to right, $pink, $purple);
+      color: $white;
+      bottom: 20px;
+      right: 10px;
+      border-radius: 12px;
+    }
+
+    .card-footer {
+     .arrow-icon{
+        transition: transform 0.4s ease-out;
+      }
+    }
+
+    &:hover {
+      .blog-img {
+        transform: scale(1.1);
+      }
+
+      h4,
+      .card-footer {
+        color: $pink;
+      }
+
+      .card-footer {
+        .arrow-icon {
+          transform: translateX(5px);
+        }
+      }
+    }
+  }
+
+  //EVENT PAGE SCSS
+  //feature card
+  &.feature-card {
+    border: none;
+    transition: 0.3s;
+    background: lighten($pink, 43%);
+    box-shadow: 0 4px 10px rgba($gray-900, 0.1);
+
+    .feature-icon {
+      font-size: 40px;
+    }
+
+    &:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 20px rgba($gray-900, 0.5);
+    }
+  }
+
+  //PORTFOIO PAGE SCSS 
+  //upcomming event section
+
+
+  &.event-card {
+    border: 1px solid lighten($white, 10%);
+    box-shadow: 0 10px 10px rgba($gray-900, 0.4);
+
+    .event-card-img {
+      transition: transform 0.4s ease-in-out;
+    }
+
+    .fa-location-dot {
+      color: $pink;
+    }
+
+    .date-time-info {
+      background: $bg-gradient;
+      color: $white;
+      top: 20px;
+      right: 10px;
+      height: 65px;
+      width: 65px;
+      border-radius: 50%;
+    }
+
+    &:hover {
+      .event-card-img {
+        transform: scale(1.1);
+      }
+
+      h4,
+      .footer {
+        color: $pink;
+      }
+    }
+  }
+
+  //PRICE PAGE SCSS
+
+  &.price-card {
+    box-shadow: 0 10px 20px rgba($gray-500, 0.8);
+    transition: transform 0.3s ease, border 0.3s ease;
+    border: 2px solid transparent;
+
+    .card-body {
+      padding: 24px;
+    }
+
+    .service-list {
+      .fa-circle-check {
+        background-color: $white;
+        color: $purple;
+      }
+    }
+
+    &:hover {
+      transform: scale(1.1);
+      border: 2px solid $pink;
+    }
+  }
+
+//BLOG PAGE SCSS
+  &.category-card {
+    .category-list {
+      padding: 12px 0;
+      border-bottom: 1px solid lighten($gray-500, 20%);
+      font-size: 1rem;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      color: $gray-800;
+      cursor: pointer;
+      transition: 0.2s ease-in-out;
+
+      &:hover {
+        color: $pink;
+
+        .fa-chevron-right {
+          color: $pink;
+        }
+      }
+    }
+
+   .fa-chevron-right{
+      margin-right: 12px;
+      color: $gray-900;
+    }
+
+  }
+
+  &.side-blog-card {
+    .blogs {
+      .side-blog-img {
+        height: 100px;
+        width: 100%;
+      }
+    }
+  }
+
+  &.tag-card {
+    .tags {
+      span {
+        color: $black !important;
+        background-color: $gray-100;
+      }
+    }
+  }
+}
